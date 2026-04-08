@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Smart Price Comparator</title>
+    {% load static %}
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+</head>
+<body>
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="mb-0">Smart Price Comparator</h2>
+                <div class="d-flex gap-2">
+                    <a href="{% url 'comparator:login' %}" class="btn btn-outline-light btn-sm">Login</a>
+                    <a href="{% url 'comparator:register' %}" class="btn btn-outline-light btn-sm">Register</a>
+                    <a href="{% url 'admin:index' %}" class="btn btn-app btn-sm">Admin</a>
+                </div>
+            </div>
+
+            <div class="app-card p-4 p-md-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-7">
+                        <h1 class="mb-3">Compare prices in seconds</h1>
+                        <p class="text-soft mb-4">
+                            Search products across Amazon and Flipkart, view the lowest price, and spot the best deal quickly.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="{% url 'comparator:login' %}" class="btn btn-app">Start Comparing</a>
+                            <a href="{% url 'comparator:register' %}" class="btn btn-outline-light">Create Account</a>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="app-card p-3">
+                            <h5 class="mb-3">Quick Navigation</h5>
+                            <div class="d-grid gap-2">
+                                <a href="{% url 'comparator:login' %}" class="btn btn-outline-light">User Login</a>
+                                <a href="{% url 'comparator:register' %}" class="btn btn-outline-light">User Register</a>
+                                <a href="{% url 'admin:index' %}" class="btn btn-app">Admin Panel</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

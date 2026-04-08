@@ -1,0 +1,41 @@
+body {
+  min-height: 100vh;
+  background: radial-gradient(1200px circle at 15% 10%, rgba(31, 143, 255, 0.2), transparent 45%),
+    radial-gradient(900px circle at 90% 15%, rgba(108, 92, 231, 0.2), transparent 35%),
+    radial-gradient(700px circle at 30% 90%, rgba(0, 210, 211, 0.18), transparent 40%),
+    #0b1220;
+  color: #eaf2ff;
+}
+
+.app-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.btn-app {
+  background: linear-gradient(90deg, #1f8fff, #6c5ce7);
+  border: 0;
+  color: #fff;
+}
+
+.btn-app:hover {
+  color: #fff;
+  filter: brightness(1.05);
+}
+
+.text-soft {
+  color: rgba(234, 242, 255, 0.78) !important;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.table,
+.table thead th {
+  color: #eaf2ff !important;
+}
